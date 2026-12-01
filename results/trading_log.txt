@@ -1,18 +1,18 @@
 ======================================================================
 📊 PAPER TRADING - LIVE MONITORING
 ======================================================================
-⏰ 2026-11-29 20:47:50 IST
+⏰ 2026-12-01 02:56:24 IST
 
 ======================================================================
 DOWNLOADING BANK NIFTY DATA - MULTIPLE FALLBACK METHODS
 ======================================================================
-Target date range: 2026-07-02 to 2026-11-29
+Target date range: 2026-07-04 to 2026-12-01
 
 Trying yahooquery for ^NSEBANK...
-✓ yahooquery worked! Got 246 days
-✓ Data loaded: 246 days
-  Range: 2025-11-27 to 2026-11-27
-  Latest: ₹630.41
+✓ yahooquery worked! Got 245 days
+✓ Data loaded: 245 days
+  Range: 2025-12-01 to 2026-11-30
+  Latest: ₹647.87
 
 ======================================================================
 🚀 RUNNING SIMULATION
@@ -62,8 +62,8 @@ Reason: 20-MA crossed above 50-MA (uptrend confirmed)
 💰 ACCOUNT
 ──────────────────────────────────────────────────────────────────────
 Starting:  ₹     100,000.00
-Current:   ₹     101,228.97
-P&L:       ₹      +1,228.97 (+1.23%)
+Current:   ₹     103,883.27
+P&L:       ₹      +3,883.27 (+3.88%)
                                  ✅ PROFIT
 
 📊 STATUS
@@ -81,7 +81,7 @@ What this means:
   • Bot bought Bank Nifty on Oct 15 @ ₹564.96
   • Position size: 168 units
   • Stop-loss: ₹553.67 (-2%)
-  • Unrealized P&L: ₹+1,228.97 (+1.23%)
+  • Unrealized P&L: ₹+3,883.27 (+3.88%)
 
 What happens next:
   1️⃣ If 25-MA crosses below 60-MA → AUTO SELL (lock profit)
@@ -101,7 +101,7 @@ REMEMBER:
   • Trust the process!
 
 ======================================================================
-📅 Next check: Tomorrow 20:47 IST
+📅 Next check: Tomorrow 02:56 IST
 ======================================================================
 
 🎯 DAILY ROUTINE:
