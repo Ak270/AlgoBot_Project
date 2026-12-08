@@ -1,34 +1,34 @@
 {
-  "last_updated": "2026-12-08 02:27:38 IST",
+  "last_updated": "2026-12-08 23:42:39 IST",
   "market": {
     "symbol": "Bank Nifty",
-    "current_price": 642.656015625,
-    "ma25": 612.77611875,
-    "ma60": 578.3164895833332,
-    "latest_date": "2026-12-07",
-    "data_days": 245
+    "current_price": NaN,
+    "ma25": NaN,
+    "ma60": NaN,
+    "latest_date": "2026-12-08",
+    "data_days": 246
   },
   "signal": {
-    "status": "HOLD",
-    "trend": "BULLISH",
-    "description": "MA25 above MA60"
+    "status": "WAITING",
+    "trend": "BEARISH",
+    "description": "MA25 below MA60"
   },
   "position": {
-    "active": true,
-    "entry_date": "2026-11-16",
-    "entry_price": 615.758984375,
-    "current_price": 642.656015625,
-    "stop_loss": 603.4438046874999,
+    "active": false,
+    "entry_date": null,
+    "entry_price": null,
+    "current_price": null,
+    "stop_loss": null,
     "target": "MA Crossover (Dynamic)",
-    "days_held": 21,
-    "unrealized_pnl_pct": 4.37,
-    "unrealized_pnl_value": 3090.52
+    "days_held": 0,
+    "unrealized_pnl_pct": 0,
+    "unrealized_pnl_value": 0
   },
   "account": {
     "initial_capital": 100000.0,
-    "current_value": 103090.5189259531,
-    "total_return_pct": 3.09,
-    "total_profit": 3090.52,
+    "current_value": NaN,
+    "total_return_pct": NaN,
+    "total_profit": NaN,
     "cash": 5406.8
   },
   "stats": {
@@ -62,20 +62,6 @@
       "pnl_pct": 8.566313180002737,
       "days_held": 134,
       "result": "WIN"
-    },
-    {
-      "trade_num": 2,
-      "entry_date": "2026-11-16",
-      "entry_price": 615.758984375,
-      "exit_date": "ACTIVE",
-      "exit_price": "ACTIVE",
-      "quantity": 181,
-      "entry_value": 111452.37617187499,
-      "exit_value": "ACTIVE",
-      "pnl": -5007.921074046884,
-      "pnl_pct": 4.368110239966816,
-      "days_held": 21,
-      "result": "ACTIVE"
     }
   ]
 }

@@ -1,7 +1,7 @@
 ======================================================================
 📊 PAPER TRADING - LIVE MONITORING
 ======================================================================
-⏰ 2026-12-08 02:27:36 IST
+⏰ 2026-12-08 23:42:37 IST
 
 ======================================================================
 DOWNLOADING BANK NIFTY DATA - MULTIPLE FALLBACK METHODS
@@ -9,10 +9,10 @@ DOWNLOADING BANK NIFTY DATA - MULTIPLE FALLBACK METHODS
 Target date range: 2026-07-11 to 2026-12-08
 
 Trying yahooquery for ^NSEBANK...
-✓ yahooquery worked! Got 245 days
-✓ Data loaded: 245 days
-  Range: 2025-12-08 to 2026-12-07
-  Latest: ₹642.66
+✓ yahooquery worked! Got 246 days
+✓ Data loaded: 246 days
+  Range: 2025-12-08 to 2026-12-08
+  Latest: ₹nan
 
 ======================================================================
 🚀 RUNNING SIMULATION
@@ -62,46 +62,30 @@ Reason: 20-MA crossed above 50-MA (uptrend confirmed)
 💰 ACCOUNT
 ──────────────────────────────────────────────────────────────────────
 Starting:  ₹     100,000.00
-Current:   ₹     103,090.52
-P&L:       ₹      +3,090.52 (+3.09%)
-                                 ✅ PROFIT
+Current:   ₹            nan
+P&L:       ₹           +nan (+nan%)
 
 📊 STATUS
 ──────────────────────────────────────────────────────────────────────
-Position:               🟢 LONG (In Trade)
-                        Unrealized profit
+Position:           ⏳ WAITING (No Signal)
 
 ======================================================================
 📝 INTERPRETATION
 ======================================================================
 
-🔵 YOU ARE CURRENTLY IN A TRADE!
+📊 TRADE COMPLETED
 
-What this means:
-  • Bot bought Bank Nifty on Oct 15 @ ₹564.96
-  • Position size: 168 units
-  • Stop-loss: ₹553.67 (-2%)
-  • Unrealized P&L: ₹+3,090.52 (+3.09%)
+Result: ₹+nan (+nan%)
 
-What happens next:
-  1️⃣ If 25-MA crosses below 60-MA → AUTO SELL (lock profit)
-  2️⃣ If price hits ₹553.67 → AUTO SELL (stop-loss)
-  3️⃣ If neither → KEEP HOLDING
+❌ LOSS - but stop-loss protected from disaster
 
 YOUR JOB:
-  ✅ Do NOTHING - let bot manage
-  ✅ Run this script daily (2 min)
-  ✅ Journal your emotions
-  ❌ DON'T manually sell
-
-REMEMBER:
-  • Backtest win rate: 45.5%
-  • Win/Loss ratio: 5.23:1
-  • Not every trade wins, but system is profitable
-  • Trust the process!
+  ✅ Review trade in journal
+  ✅ Analyze your emotional response
+  ✅ Continue monitoring for next signal
 
 ======================================================================
-📅 Next check: Tomorrow 02:27 IST
+📅 Next check: Tomorrow 23:42 IST
 ======================================================================
 
 🎯 DAILY ROUTINE:
