@@ -1,17 +1,17 @@
 ======================================================================
 📊 PAPER TRADING - LIVE MONITORING
 ======================================================================
-⏰ 2026-12-21 21:14:42 IST
+⏰ 2026-12-22 19:33:24 IST
 
 ======================================================================
 DOWNLOADING BANK NIFTY DATA - MULTIPLE FALLBACK METHODS
 ======================================================================
-Target date range: 2026-07-24 to 2026-12-21
+Target date range: 2026-07-25 to 2026-12-22
 
 Trying yahooquery for ^NSEBANK...
-✓ yahooquery worked! Got 245 days
-✓ Data loaded: 245 days
-  Range: 2025-12-22 to 2026-12-21
+✓ yahooquery worked! Got 246 days
+✓ Data loaded: 246 days
+  Range: 2025-12-22 to 2026-12-22
   Latest: ₹nan
 
 ======================================================================
@@ -85,7 +85,7 @@ YOUR JOB:
   ✅ Continue monitoring for next signal
 
 ======================================================================
-📅 Next check: Tomorrow 21:14 IST
+📅 Next check: Tomorrow 19:33 IST
 ======================================================================
 
 🎯 DAILY ROUTINE:
