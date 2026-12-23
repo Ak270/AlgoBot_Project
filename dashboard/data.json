@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-22 19:33:27 IST",
+  "last_updated": "2026-12-23 19:14:20 IST",
   "market": {
     "symbol": "Bank Nifty",
     "current_price": NaN,
     "ma25": NaN,
     "ma60": NaN,
-    "latest_date": "2026-12-22",
-    "data_days": 246
+    "latest_date": "2026-12-23",
+    "data_days": 245
   },
   "signal": {
     "status": "WAITING",
