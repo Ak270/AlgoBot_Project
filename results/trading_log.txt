@@ -1,18 +1,19 @@
 ======================================================================
 📊 PAPER TRADING - LIVE MONITORING
 ======================================================================
-⏰ 2026-12-28 22:52:39 IST
+⏰ 2026-12-29 20:17:48 IST
 
 ======================================================================
 DOWNLOADING BANK NIFTY DATA - MULTIPLE FALLBACK METHODS
 ======================================================================
-Target date range: 2026-07-31 to 2026-12-28
+Target date range: 2026-08-01 to 2026-12-29
 
-Trying yahooquery for ^NSEBANK...
-✓ yahooquery worked! Got 245 days
-✓ Data loaded: 245 days
-  Range: 2025-12-29 to 2026-12-28
-  Latest: ₹nan
+✗ yahooquery not installed
+Trying yfinance for ^NSEBANK...
+✓ yfinance worked! Got 100 days
+✓ Data loaded: 100 days
+  Range: 2026-08-03 to 2026-12-28
+  Latest: ₹633.92
 
 ======================================================================
 🚀 RUNNING SIMULATION
@@ -34,24 +35,9 @@ Logic: Buy when fast > slow (uptrend)
 
 
 -----------------------------🟢 BUY SIGNAL-----------------------------
-Date: 2026-06-17
-Price: ₹575.85
-Size: 164 units
-Stop: ₹564.33
-Reason: 20-MA crossed above 50-MA (uptrend confirmed)
-======================================================================
-
------------------------🔴 SELL SIGNAL (MA Cross)-----------------------
-Date: 2026-09-07
-Exit: ₹570.88
-P&L: ₹-814.67 (-0.86%)
-Reason: 20-MA crossed below 50-MA (downtrend)
-======================================================================
-
------------------------------🟢 BUY SIGNAL-----------------------------
 Date: 2026-11-16
 Price: ₹615.76
-Size: 152 units
+Size: 154 units
 Stop: ₹603.44
 Reason: 20-MA crossed above 50-MA (uptrend confirmed)
 ======================================================================
@@ -62,30 +48,46 @@ Reason: 20-MA crossed above 50-MA (uptrend confirmed)
 💰 ACCOUNT
 ──────────────────────────────────────────────────────────────────────
 Starting:  ₹     100,000.00
-Current:   ₹            nan
-P&L:       ₹           +nan (+nan%)
+Current:   ₹     102,811.49
+P&L:       ₹      +2,811.49 (+2.81%)
+                                 ✅ PROFIT
 
 📊 STATUS
 ──────────────────────────────────────────────────────────────────────
-Position:           ⏳ WAITING (No Signal)
+Position:               🟢 LONG (In Trade)
+                        Unrealized profit
 
 ======================================================================
 📝 INTERPRETATION
 ======================================================================
 
-📊 TRADE COMPLETED
+🔵 YOU ARE CURRENTLY IN A TRADE!
 
-Result: ₹+nan (+nan%)
+What this means:
+  • Bot bought Bank Nifty on Oct 15 @ ₹564.96
+  • Position size: 168 units
+  • Stop-loss: ₹553.67 (-2%)
+  • Unrealized P&L: ₹+2,811.49 (+2.81%)
 
-❌ LOSS - but stop-loss protected from disaster
+What happens next:
+  1️⃣ If 25-MA crosses below 60-MA → AUTO SELL (lock profit)
+  2️⃣ If price hits ₹553.67 → AUTO SELL (stop-loss)
+  3️⃣ If neither → KEEP HOLDING
 
 YOUR JOB:
-  ✅ Review trade in journal
-  ✅ Analyze your emotional response
-  ✅ Continue monitoring for next signal
+  ✅ Do NOTHING - let bot manage
+  ✅ Run this script daily (2 min)
+  ✅ Journal your emotions
+  ❌ DON'T manually sell
+
+REMEMBER:
+  • Backtest win rate: 45.5%
+  • Win/Loss ratio: 5.23:1
+  • Not every trade wins, but system is profitable
+  • Trust the process!
 
 ======================================================================
-📅 Next check: Tomorrow 22:52 IST
+📅 Next check: Tomorrow 20:17 IST
 ======================================================================
 
 🎯 DAILY ROUTINE:
