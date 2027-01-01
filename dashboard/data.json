@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-31 20:04:19 IST",
+  "last_updated": "2027-01-01 20:17:41 IST",
   "market": {
     "symbol": "Bank Nifty",
-    "current_price": 626.5344921875,
-    "ma25": 636.5105984375,
-    "ma60": 598.7038815104167,
-    "latest_date": "2026-12-30",
+    "current_price": 629.5955078125,
+    "ma25": 636.21311875,
+    "ma60": 600.1220149739584,
+    "latest_date": "2026-12-31",
     "data_days": 102
   },
   "signal": {
@@ -17,18 +17,18 @@
     "active": true,
     "entry_date": "2026-11-16",
     "entry_price": 615.758984375,
-    "current_price": 626.5344921875,
+    "current_price": 629.5955078125,
     "stop_loss": 603.4438046874999,
     "target": "MA Crossover (Dynamic)",
-    "days_held": 44,
-    "unrealized_pnl_pct": 1.75,
-    "unrealized_pnl_value": 1674.51
+    "days_held": 45,
+    "unrealized_pnl_pct": 2.25,
+    "unrealized_pnl_value": 2145.91
   },
   "account": {
     "initial_capital": 100000.0,
-    "current_value": 101674.5097678203,
-    "total_return_pct": 1.67,
-    "total_profit": 1674.51,
+    "current_value": 102145.90617407032,
+    "total_return_pct": 2.15,
+    "total_profit": 2145.91,
     "cash": 5188.2
   },
   "stats": {
@@ -72,9 +72,9 @@
       "quantity": 181,
       "entry_value": 111452.37617187499,
       "exit_value": "ACTIVE",
-      "pnl": -6423.930232179686,
-      "pnl_pct": 1.749955434826056,
-      "days_held": 44,
+      "pnl": -5952.53382592967,
+      "pnl_pct": 2.247068055619894,
+      "days_held": 45,
       "result": "ACTIVE"
     }
   ]
